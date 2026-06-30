@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FILALIVRE - Seleção</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f0f4f8; color: #333; padding: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+        .phone-container { width: 360px; height: 740px; background: #ffffff; border: 12px solid #333; border-radius: 36px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); display: flex; flex-direction: column; overflow-y: auto; position: relative; }
+        .app-header { background: #0056b3; color: white; padding: 25px 15px; text-align: center; border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; }
+        .app-header h1 { font-size: 22px; font-weight: bold; letter-spacing: 1px; }
+        .app-content { padding: 20px 15px; flex: 1; }
+        .section-title { font-size: 16px; font-weight: bold; margin-bottom: 15px; color: #13315c; }
+        .card-selection { background: #f8f9fa; border: 1px solid #e9ecef; padding: 15px; border-radius: 10px; margin-bottom: 12px; transition: all 0.2s; text-decoration: none; display: block; color: inherit; }
+        .card-selection:hover { border-color: #0056b3; background: #f1f7fd; }
+        .card-selection h3 { font-size: 15px; color: #333; font-weight: 600; }
+        .card-selection p { font-size: 13px; color: #6c757d; margin-top: 4px; }
+        .badge { display: inline-block; background: #e2e8f0; color: #4a5568; font-size: 11px; padding: 3px 8px; border-radius: 12px; margin-top: 8px; font-weight: 500; }
+        .selected-info { font-size: 13px; color: #6c757d; margin-bottom: 15px; margin-top: -5px; }
+    </style>
+</head>
+<body>
+
+    <div class="phone-container">
+        <div class="app-header">
+            <h1>FILALIVRE</h1>
+        </div>
+        <div class="app-content">
+            <div class="section-title">Escolha a unidade de saúde</div>
+            
+            <div class="card-selection" style="border-color: #0056b3; background: #f1f7fd;">
+                <h3>Unidade de Saúde da Família Norte</h3>
+                <p>Zona Norte</p>
+                <span class="badge" style="background:#0056b3; color:white;">Selecionada</span>
+            </div>
+
+            <div class="card-selection">
+                <h3>Unidade Básica de Saúde Central</h3>
+                <p>Centro</p>
+                <span class="badge">5 especialidades</span>
+            </div>
+
+            <div class="section-title" style="margin-top:25px;">Escolha a especialidade</div>
+            <div class="selected-info">Unidade: USF Norte</div>
+
+            <a href="fila-ativa.html" class="card-selection">
+                <h3>Clínica Geral</h3>
+                <p>Clique para entrar na fila</p>
+            </a>
+            <a href="fila-ativa.html" class="card-selection">
+                <h3>Pediatria</h3>
+                <p>Clique para entrar na fila</p>
+            </a>
+            <a href="fila-ativa.html" class="card-selection">
+                <h3>Odontologia</h3>
+                <p>Clique para entrar na fila</p>
+            </a>
+        </div>
+    </div>
+
+</body>
+</html>

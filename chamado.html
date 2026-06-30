@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FILALIVRE - Chamado</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f0f4f8; color: #333; padding: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+        .phone-container { width: 360px; height: 740px; background: #ffffff; border: 12px solid #333; border-radius: 36px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); display: flex; flex-direction: column; overflow-y: auto; position: relative; }
+        .app-header { background: #0056b3; color: white; padding: 25px 15px; text-align: center; border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; }
+        .app-header h1 { font-size: 22px; font-weight: bold; letter-spacing: 1px; }
+        .app-content { padding: 20px 15px; flex: 1; display: flex; flex-direction: column; }
+        .alert-call { background: #fff3cd; border: 1px solid #ffeeba; color: #856404; padding: 18px; border-radius: 14px; text-align: center; margin-bottom: 25px; box-shadow: 0 4px 10px rgba(133,100,4,0.1); animation: pulse 2s infinite; }
+        @keyframes pulse { 0% { transform: scale(1); } 50% { transform: scale(1.02); } 100% { transform: scale(1); } }
+        .alert-call h3 { font-size: 20px; margin-bottom: 6px; font-weight: bold; }
+        .alert-call p { font-size: 14px; line-height: 1.4; }
+        .section-title { font-size: 16px; font-weight: bold; margin-bottom: 12px; color: #13315c; }
+        .history-card { border-left: 4px solid #28a745; background: #f8f9fa; padding: 14px; border-radius: 6px; margin-bottom: 12px; box-shadow: 0 1px 3px rgba(0,0,0,0.05); }
+        .history-card .title-row { display: flex; justify-content: space-between; align-items: center; }
+        .history-card b { font-size: 14px; color: #333; }
+        .history-card .status-badge { color: #28a745; font-size: 12px; font-weight: bold; background: rgba(40,167,69,0.1); padding: 2px 8px; border-radius: 10px; }
+        .history-card .meta { display: flex; justify-content: space-between; font-size: 12px; color: #6c757d; margin-top: 8px; }
+        .btn-restart { background: #13315c; color: white; text-decoration: none; text-align: center; padding: 12px; border-radius: 8px; font-weight: bold; margin-top: auto; font-size: 14px; }
+        .app-footer { background: #f8f9fa; border-top: 1px solid #e9ecef; display: flex; justify-content: space-around; padding: 12px 0; margin-top: 20px; }
+        .footer-item { text-align: center; font-size: 12px; color: #6c757d; text-decoration: none; font-weight: 500; }
+        .footer-item b { color: #495057; display: block; margin-bottom: 2px; }
+    </style>
+</head>
+<body>
+
+    <div class="phone-container">
+        <div class="app-header">
+            <h1>FILALIVRE</h1>
+        </div>
+        <div class="app-content">
+            <div class="alert-call">
+                <h3>É a sua vez!</h3>
+                <p>Sua senha <b>CG746</b> foi chamada. Dirija-se ao atendimento imediatamente.</p>
+            </div>
+
+            <div class="section-title">Seus atendimentos anteriores</div>
+            
+            <div class="history-card">
+                <div class="title-row">
+                    <b>Clínica Geral (CG141)</b>
+                    <span class="status-badge">Finalizado</span>
+                </div>
+                <div class="meta">
+                    <span>Data: 15/06/2026</span>
+                    <span>20:23 às 20:26</span>
+                </div>
+            </div>
+
+            <div class="history-card">
+                <div class="title-row">
+                    <b>Enfermagem (EN511)</b>
+                    <span class="status-badge">Finalizado</span>
+                </div>
+                <div class="meta">
+                    <span>Data: 15/06/2026</span>
+                    <span>20:23 às 20:28</span>
+                </div>
+            </div>
+
+            <a href="index.html" class="btn-restart">Sair / Voltar ao Login</a>
+        </div>
+        <div class="app-footer">
+            <a href="#" class="footer-item"><b>Histórico</b>Seus atendimentos</a>
+            <a href="#" class="footer-item"><b>Perfil</b>Seus dados</a>
+        </div>
+    </div>
+
+</body>
+</html>

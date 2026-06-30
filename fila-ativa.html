@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FILALIVRE - Fila Ativa</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        body { background-color: #f0f4f8; color: #333; padding: 20px; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 100vh; }
+        .phone-container { width: 360px; height: 740px; background: #ffffff; border: 12px solid #333; border-radius: 36px; box-shadow: 0 10px 25px rgba(0,0,0,0.2); display: flex; flex-direction: column; overflow-y: auto; position: relative; }
+        .app-header { background: #0056b3; color: white; padding: 25px 15px; text-align: center; border-bottom-left-radius: 15px; border-bottom-right-radius: 15px; }
+        .app-header h1 { font-size: 22px; font-weight: bold; letter-spacing: 1px; }
+        .app-content { padding: 20px 15px; flex: 1; display: flex; flex-direction: column; }
+        .welcome-text { font-size: 16px; color: #495057; margin-bottom: 15px; }
+        .welcome-text b { color: #13315c; font-size: 18px; }
+        .ticket-card { background: linear-gradient(135deg, #0076f7, #0056b3); color: white; border-radius: 18px; padding: 22px; text-align: center; box-shadow: 0 6px 15px rgba(0,86,179,0.3); position: relative; }
+        .ticket-card .specialty { font-size: 14px; opacity: 0.9; text-transform: uppercase; font-weight: 600; letter-spacing: 0.5px; }
+        .ticket-card .status { position: absolute; top: 15px; right: 15px; background: rgba(255,255,255,0.25); padding: 3px 10px; border-radius: 12px; font-size: 12px; font-weight: 500; }
+        .ticket-number { font-size: 46px; font-weight: bold; margin: 15px 0; letter-spacing: 2px; }
+        .grid-info { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 20px; background: #fff; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); border: 1px solid #e9ecef; overflow: hidden; }
+        .info-box { text-align: center; padding: 15px 5px; border-right: 1px solid #e9ecef; }
+        .info-box:last-child { border-right: none; }
+        .info-box .value { font-size: 20px; font-weight: bold; color: #13315c; }
+        .info-box .label { font-size: 12px; color: #718096; margin-top: 4px; }
+        .btn-primary { background: #6c757d; color: white; text-decoration: none; display: block; width: 100%; padding: 13px; border-radius: 8px; font-size: 15px; font-weight: bold; text-align: center; border: none; margin-top: auto; transition: background 0.2s; }
+        .btn-primary:hover { background: #5a6268; }
+        .app-footer { background: #f8f9fa; border-top: 1px solid #e9ecef; display: flex; justify-content: space-around; padding: 12px 0; margin-top: 20px; }
+        .footer-item { text-align: center; font-size: 12px; color: #6c757d; text-decoration: none; font-weight: 500; }
+        .footer-item b { color: #495057; display: block; margin-bottom: 2px; }
+    </style>
+</head>
+<body>
+
+    <div class="phone-container">
+        <div class="app-header">
+            <h1>FILALIVRE</h1>
+        </div>
+        <div class="app-content">
+            <p class="welcome-text">Olá, <b>Kamilly</b><br><span style="font-size:13px; color:#6c757d;">Acompanhe sua posição na fila em tempo real</span></p>
+            
+            <div class="ticket-card">
+                <span class="status">Aguardando</span>
+                <div class="specialty">Clínica Geral</div>
+                <div class="ticket-number">CG746</div>
+                <div style="font-size:12px; opacity:0.8;">Sua senha</div>
+            </div>
+
+            <div class="grid-info">
+                <div class="info-box">
+                    <div class="value">1º</div>
+                    <div class="label">Posição</div>
+                </div>
+                <div class="info-box">
+                    <div class="value">0</div>
+                    <div class="label">Na frente</div>
+                </div>
+                <div class="info-box">
+                    <div class="value">0 min</div>
+                    <div class="label">Tempo est.</div>
+                </div>
+            </div>
+
+            <!-- Botão leva para a tela de chamado (simulação de atualização) -->
+            <a href="chamado.html" class="btn-primary" style="background: #0056b3;">Simular Atualização / Chamado</a>
+        </div>
+        <div class="app-footer">
+            <a href="#" class="footer-item"><b>Histórico</b>Seus atendimentos</a>
+            <a href="#" class="footer-item"><b>Perfil</b>Seus dados</a>
+        </div>
+    </div>
+
+</body>
+</html>
